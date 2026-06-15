@@ -1,0 +1,16 @@
+[
+  {
+    "name": "示例声音",
+    "description": "请替换为自己的参考音频和已训练模型",
+    "ref_audio": "data/processed/0001.wav",
+    "ref_text": "这里填写参考音频对应的准确文本。",
+    "gpt_model": "GPT-SoVITS/GPT_weights_v2/your-model.ckpt",
+    "sovits_model": "GPT-SoVITS/SoVITS_weights_v2/your-model.pth",
+    "refs": [
+      {
+        "audio": "data/processed/0001.wav",
+        "text": "这里填写参考音频对应的准确文本。"
+      }
+    ]
+  }
+]

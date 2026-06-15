@@ -1,0 +1,46 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.conda_envs/
+.conda_pkgs/
+.venv/
+venv/
+
+# Model framework checkout and model weights
+GPT-SoVITS/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Private training data and generated media
+data/
+outputs/
+video_outputs/
+tmp_video_frames/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.mp4
+*.mov
+*.webm
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
